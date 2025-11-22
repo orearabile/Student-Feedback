@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="PortFolio.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>
+        <asp:ContentPlaceHolder ID="forTitle" runat="server">
+        </asp:ContentPlaceHolder>
+    </title>
+    <link href="~/Styles/StyleSheet1.css?v=1.1" rel="stylesheet" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <header>
+                <h1>Welcome to Student Feedback site</h1>
+            </header>
+            <section id="mainSection">
+                <nav>
+                    <asp:Menu ID="Menu1" runat="server">
+                        <Items>
+                            <asp:MenuItem NavigateUrl="~/Home.aspx" Text="Home" Value="Home"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/FeedBack.aspx" Text="Feedback" Value="Feedback"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Admin/View.aspx" Text="View" Value="View"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Login.aspx" Text="Login" Value="Login"></asp:MenuItem>
+                            
+                        </Items>
+                        
+                    </asp:Menu>
+
+                </nav>
+                <main>
+                    <h2>
+                        <asp:ContentPlaceHolder ID="secondHeading" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </h2>
+                    <asp:ContentPlaceHolder ID="mainContent" runat="server">
+
+                    </asp:ContentPlaceHolder>
+                </main>
+            </section>
+            <footer>
+                <p>Create by Orearabile Ramokoka ~ s224013580</p>
+
+            </footer>
+        </div>
+    </form>
+</body>
+</html>
